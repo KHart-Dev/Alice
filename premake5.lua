@@ -32,7 +32,7 @@ workspace "Alice"
 
     -- Release設定
     filter "configurations:Release"
-        defines { "ALICE_RELEASE" }
+        defines { "ALICE_RELEASE","NDEBUG" }
         runtime "Release"
         symbols "On"
         optimize "On"
